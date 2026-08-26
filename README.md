@@ -35,16 +35,12 @@
 ### 📊 GitHub statistikam
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ixtiyorbek10&show_icons=true&theme=synthwave&hide_border=true&count_private=true&icon_color=39FF14&title_color=00F0FF" alt="stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ixtiyorbek10&theme=synthwave&hide_border=true&ring=39FF14&fire=00F0FF" alt="streak" />
+  <img height="165" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=Ixtiyorbek10&show_icons=true&theme=synthwave&hide_border=true&count_private=true&icon_color=39FF14&title_color=00F0FF" alt="stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Ixtiyorbek10&theme=dark&hide_border=true&ring=39FF14&fire=00F0FF&background=0D1117" alt="streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ixtiyorbek10&layout=compact&theme=synthwave&hide_border=true&title_color=00F0FF" alt="top langs" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ixtiyorbek10&theme=synthwave&hide_border=true&area=true" alt="activity graph" />
+  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=Ixtiyorbek10&layout=compact&theme=synthwave&hide_border=true&title_color=00F0FF" alt="top langs" />
 </p>
 
 ---
@@ -66,8 +62,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" />
 </p>
-
-
----
-
-<p align="center"><i>⭐ Profilimga tashrif buyurganingiz uchun rahmat!</i></p>
