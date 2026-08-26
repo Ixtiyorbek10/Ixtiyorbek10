@@ -11,7 +11,14 @@
   <img src="https://img.shields.io/badge/LOCATION-Khonqa%2C%20Uzbekistan-00F0FF?style=for-the-badge&labelColor=0f0c29" />
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Ixtiyorbek10?label=Followers&style=for-the-badge&color=FF3CAC&labelColor=0f0c29&logo=github" />
+  <img src="https://komarev.com/ghpvc/?username=Ixtiyorbek10&label=Profile+Views&style=for-the-badge&color=00F0FF&labelColor=0f0c29" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000,FF7F00,FFFF00,00FF00,0000FF,4B0082,9400D3&height=4&section=header" width="100%" />
+</p>
 
 ### ⚡ Men haqimda
 
@@ -22,7 +29,9 @@
 - 📡 Frontend yangiliklarini Telegram kanalimda ulashaman
 - 🔋 Har bir yangi UI komponent — men uchun kichik g'alaba!
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000,FF7F00,FFFF00,00FF00,0000FF,4B0082,9400D3&height=4&section=header" width="100%" />
+</p>
 
 ### 🛠️ Texnologiyalar
 
@@ -30,7 +39,9 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github&theme=dark" alt="skills" />
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000,FF7F00,FFFF00,00FF00,0000FF,4B0082,9400D3&height=4&section=header" width="100%" />
+</p>
 
 ### 📊 GitHub statistikam
 
@@ -43,20 +54,38 @@
   <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=Ixtiyorbek10&layout=compact&theme=synthwave&hide_border=true&title_color=00F0FF" alt="top langs" />
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000,FF7F00,FFFF00,00FF00,0000FF,4B0082,9400D3&height=4&section=header" width="100%" />
+</p>
+
+### 🐍 Contribution ilon o'yini
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ixtiyorbek10/Ixtiyorbek10/output/github-contribution-grid-snake.svg" alt="snake game" />
+</p>
+
+> ⚠️ Bu rasm sizning repo'ingizda GitHub Action sozlangandan keyingina ishlaydi — pastdagi qo'llanmaga qarang.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000,FF7F00,FFFF00,00FF00,0000FF,4B0082,9400D3&height=4&section=header" width="100%" />
+</p>
+
+### 🏎️ Kod yo'lida
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aopajk/aopajk/master/img/car.gif" width="100%" alt="racing car"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000,FF7F00,FFFF00,00FF00,0000FF,4B0082,9400D3&height=4&section=header" width="100%" />
+</p>
 
 ### 📫 Men bilan bog'lanish
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/ixtiyorbek-baxtiyorov-a18528431/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://t.me/Senior_01_0" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-  </a>
-  <a href="mailto:baxtiyorovixtiyorbek03@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </p>
 
 <p align="center">
